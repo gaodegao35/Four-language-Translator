@@ -5,9 +5,9 @@ A chat translator for English, Chinese, Korean and Japanese that changes **how**
 **Try it:** https://four-language-translator.vercel.app (designed for phones; open it on your phone or in a narrow browser window)
 
 <p>
-<img src="docs/screenshots/chat.png" width="260" alt="A Chinese to Korean chat: each message shows its translation with copy, expand, listen and save buttons">
+<img src="docs/screenshots/chat.png" width="260" alt="An English to Korean chat: each message shows its translation with copy, expand, listen and save buttons">
 &nbsp;&nbsp;
-<img src="docs/screenshots/tone-settings.png" width="260" alt="Chat settings: a polite or casual switch, style chips and a custom role box">
+<img src="docs/screenshots/tone-settings.png" width="260" alt="Chat settings: an honorific switch, vibe chips and a custom persona box">
 </p>
 
 ## How to use it
